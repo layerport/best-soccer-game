@@ -1,0 +1,35 @@
+/* style.css — the page around the canvas. The game itself is drawn in render.js. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0a1f11;
+  color: #eaf5ec;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage {
+  text-align: center;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border: 4px solid #ffd23e;
+  border-radius: 10px;
+  background: #2f9e4f;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+
+.caption {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #b9d9be;
+}
